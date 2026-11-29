@@ -12,91 +12,13 @@
 
 <br/>
 
-## What I build
+## About me
 
-<table>
-<tr>
-<td width="33%" valign="top">
+I'm **Hoang**, a fullstack developer from Vietnam focused on **cloud and Firebase**.
 
-### ☁️ Cloud & Serverless
-Backends that scale without babysitting servers: Firebase, Cloud Functions, Vercel Functions and security rules that default to closed.
-
-</td>
-<td width="33%" valign="top">
-
-### ⚡ Fullstack Products
-From interface to database with React, Next.js, Node.js and NestJS, designed to be used on a phone first.
-
-</td>
-<td width="33%" valign="top">
-
-### 🤖 AI in the Loop
-LLM-powered features and agent workflows, with a habit of proving things work before shipping them.
-
-</td>
-</tr>
-</table>
-
-## How I ship
-
-<img src="./assets/architecture.svg" alt="How I ship: users, React and Next.js web app, Firebase Auth and serverless functions, Firestore, PostgreSQL and LLM APIs" width="100%" />
-
-## Featured work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📘 [Road to TOEIC 900](https://github.com/MeanHoang/road-to-toiec-900)
-Course material turned into a study app: searchable theory, flashcards with audio, vocabulary games and listening drills.<br/>
-`Next.js` `React` `Firebase`
-
-**[Live ↗](https://road-to-toiec-900.meanhoang.io.vn)** · Sibling: [Road to HSK 6](https://github.com/MeanHoang/road-to-hsk-6)
-
-</td>
-<td width="50%" valign="top">
-
-### 🗺️ [Road to Gather](https://github.com/MeanHoang/road-to-gather)
-Group trip planner with a survey, live results and an interactive Ha Giang Loop map.<br/>
-`React` `Firestore` `Leaflet` `Vercel`
-
-**[Live map ↗](https://road-to-gather.vercel.app/lo-trinh)**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📥 [my-data](https://github.com/MeanHoang/my-data)
-Write-only JSON ingestion API: one `POST`, one Firestore document. Nothing can be read back through the public endpoint.<br/>
-`Vercel Functions` `Firestore`
-
-</td>
-<td width="50%" valign="top">
-
-### 🚢 [my-ship](https://github.com/MeanHoang/my-ship)
-A gated, evidence-first workflow kit for Claude Code: understand, plan, code, prove, review, ship.<br/>
-`Developer tooling` `AI agents`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧭 [WahnLife](https://github.com/MeanHoang/WahnLife)
-AI-powered personal dashboard for learning, finances, schedule and work.<br/>
-`TypeScript` `LangGraph` `PostgreSQL` `Drizzle`
-
-</td>
-<td width="50%" valign="top">
-
-### 📋 [WahnPlan](https://github.com/MeanHoang/WahnPlan)
-Project management platform with Kanban boards, rich task details and comments, built as a monorepo.<br/>
-`Next.js` `NestJS` `Prisma` `PostgreSQL`
-
-</td>
-</tr>
-</table>
+- ☁️ I build serverless backends and web apps on Firebase and the cloud.
+- ⚡ I work end to end with React, Next.js and Node.js.
+- 🤖 I use AI in my products and in the way I build them.
 
 ## Toolbox
 
