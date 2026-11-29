@@ -2,6 +2,10 @@
 
 <img src="./assets/hero.svg" alt="Trinh Minh Hoang — Fullstack Developer, Cloud & Firebase" width="100%" />
 
+<br/><br/>
+
+<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExejU0bjZvaDM0Z3R0bmtkaWR0bWowdjhqZDh2ejUxbjNoNjliZXhsOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ttknk7M3d3UBEeZsii/giphy.gif" alt="Pixel art animation" width="100%" />
+
 <br/>
 
 <a href="https://personal-blog-beige-eta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1530?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
