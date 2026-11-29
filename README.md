@@ -39,22 +39,7 @@ LLM-powered features and agent workflows, with a habit of proving things work be
 
 ## How I ship
 
-```mermaid
-flowchart LR
-    U([Users]) --> W["Web app<br/>React · Next.js"]
-    W --> A["Firebase Auth"]
-    W --> F["Serverless functions<br/>Node.js"]
-    F --> DB[("Firestore")]
-    F --> SQL[("PostgreSQL")]
-    F --> AI["LLM APIs<br/>agents"]
-
-    classDef client fill:#0d1530,stroke:#61dafb,color:#fff
-    classDef cloud fill:#2a1a05,stroke:#ff8a00,color:#fff
-    classDef data fill:#0b1f3d,stroke:#4285f4,color:#fff
-    class U,W client
-    class A,F,AI cloud
-    class DB,SQL data
-```
+<img src="./assets/architecture.svg" alt="How I ship: users, React and Next.js web app, Firebase Auth and serverless functions, Firestore, PostgreSQL and LLM APIs" width="100%" />
 
 ## Featured work
 
